@@ -1,0 +1,28 @@
+# Dependências
+node_modules/
+
+# Build e cache
+dist/
+build/
+.next/
+.vite/
+.cache/
+.turbo/
+coverage/
+*.tsbuildinfo
+
+# Variáveis de ambiente (mantém só os exemplos)
+.env
+.env.*
+!.env.example
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Sistema e editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
